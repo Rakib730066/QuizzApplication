@@ -1,0 +1,147 @@
+{
+  "quizId": "quiz001",
+  "title": "Java Basics Quiz",
+  "description": "A short quiz to test your knowledge of Java fundamentals.",
+  "pages": [
+    {
+      "timeLimit": 20,
+      "elementsList": [
+        {
+          "type": "radiogroup",
+          "name": "q1",
+          "title": "Which company originally developed Java?",
+          "choicesOrder": "random",
+          "choices": ["Microsoft", "Sun Microsystems", "Apple", "Google"],
+          "correctAnswer": "Sun Microsystems",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "timeLimit": 15,
+      "elementsList": [
+        {
+          "type": "boolean",
+          "name": "q2",
+          "title": "Java is a statically typed programming language.",
+          "labelTrue": "True",
+          "labelFalse": "False",
+          "correctAnswer": true,
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "timeLimit": 20,
+      "elementsList": [
+        {
+          "type": "radiogroup",
+          "name": "q3",
+          "title": "What keyword is used to inherit a class in Java?",
+          "choicesOrder": "random",
+          "choices": ["inherits", "extends", "implements", "inheritsFrom"],
+          "correctAnswer": "extends",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "timeLimit": 20,
+      "elementsList": [
+        {
+          "type": "radiogroup",
+          "name": "q4",
+          "title": "Which method is the entry point of a Java program?",
+          "choicesOrder": "random",
+          "choices": ["start()", "main()", "init()", "run()"],
+          "correctAnswer": "main()",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "timeLimit": 20,
+      "elementsList": [
+        {
+          "type": "radiogroup",
+          "name": "q5",
+          "title": "Which of the following is not a Java primitive data type?",
+          "choicesOrder": "random",
+          "choices": ["int", "float", "boolean", "String"],
+          "correctAnswer": "String",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "timeLimit": 20,
+      "elementsList": [
+        {
+          "type": "radiogroup",
+          "name": "q6",
+          "title": "Which keyword is used to prevent inheritance in Java?",
+          "choicesOrder": "random",
+          "choices": ["static", "final", "private", "sealed"],
+          "correctAnswer": "final",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "timeLimit": 20,
+      "elementsList": [
+        {
+          "type": "radiogroup",
+          "name": "q7",
+          "title": "Which of these is used to handle exceptions in Java?",
+          "choicesOrder": "random",
+          "choices": ["try-catch", "throw-catch", "do-catch", "error-handler"],
+          "correctAnswer": "try-catch",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "timeLimit": 15,
+      "elementsList": [
+        {
+          "type": "boolean",
+          "name": "q8",
+          "title": "Interfaces in Java can contain abstract methods only.",
+          "labelTrue": "True",
+          "labelFalse": "False",
+          "correctAnswer": false,
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "timeLimit": 20,
+      "elementsList": [
+        {
+          "type": "radiogroup",
+          "name": "q9",
+          "title": "Which collection class allows duplicate elements?",
+          "choicesOrder": "random",
+          "choices": ["Set", "Map", "List", "Queue"],
+          "correctAnswer": "List",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "timeLimit": 20,
+      "elementsList": [
+        {
+          "type": "radiogroup",
+          "name": "q10",
+          "title": "What is the default value of a boolean variable in Java?",
+          "choicesOrder": "random",
+          "choices": ["true", "false", "null", "0"],
+          "correctAnswer": "false",
+          "isRequired": true
+        }
+      ]
+    }
+  ]
+}

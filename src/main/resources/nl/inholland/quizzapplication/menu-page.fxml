@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="nl.inholland.quizzapplication.controllers.MenuController"
+            prefHeight="600.0" prefWidth="800.0"
+            style="-fx-background-color: linear-gradient(to bottom right, #f4f7fa, #dde6f1);">
+
+    <VBox alignment="CENTER" spacing="20"
+          AnchorPane.topAnchor="0" AnchorPane.bottomAnchor="0"
+          AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+
+        <children>
+            <!-- Title -->
+            <Label text="Java Quiz Game">
+                <font>
+                    <Font name="Segoe UI Bold" size="28.0"/>
+                </font>
+                <textFill>
+                    <LinearGradient startX="0" startY="0" endX="1" endY="1">
+                        <stops>
+                            <Stop offset="0" color="#3a6073"/>
+                            <Stop offset="1" color="#16222a"/>
+                        </stops>
+                    </LinearGradient>
+                </textFill>
+            </Label>
+
+            <!-- Card container -->
+            <VBox alignment="CENTER" spacing="15"
+                  style="-fx-background-color: white;
+                         -fx-padding: 40;
+                         -fx-background-radius: 12;
+                         -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10,0,0,4);">
+
+                <children>
+                    <!-- Player name + start button -->
+                    <HBox alignment="CENTER" spacing="10">
+                        <Label text="Enter your name:" style="-fx-font-size: 14;">
+                            <font>
+                                <Font name="Segoe UI" size="14.0"/>
+                            </font>
+                        </Label>
+                        <TextField fx:id="playerNameField" prefWidth="200"
+                                   style="-fx-background-radius: 6; -fx-border-radius: 6;"/>
+                        <Button fx:id="btnStartQuiz"
+                                text="Start Quiz"
+                                onAction="#startQuiz"
+                                disable="true"
+                                style="-fx-background-color: #4CAF50; -fx-text-fill: white;
+                                       -fx-background-radius: 6; -fx-font-size: 13;"/>
+                    </HBox>
+
+                    <!-- Load quiz file -->
+                    <Button fx:id="btnLoadQuiz"
+                            text="Load Quiz"
+                            onAction="#loadQuiz"
+                            style="-fx-background-color: #2196F3; -fx-text-fill: white;
+                                   -fx-font-size: 14; -fx-background-radius: 8;
+                                   -fx-padding: 6 20 6 20;"/>
+
+                    <!-- Status text -->
+                    <Label fx:id="fileStatusLabel" textFill="#555" style="-fx-font-size: 12;"/>
+
+                    <!-- Exit button -->
+                    <Button fx:id="btnExit"
+                            text="Exit"
+                            onAction="#exitApplication"
+                            style="-fx-background-color: #f44336; -fx-text-fill: white;
+                                   -fx-font-size: 14; -fx-background-radius: 8;
+                                   -fx-padding: 6 20 6 20;"/>
+                </children>
+            </VBox>
+        </children>
+    </VBox>
+</AnchorPane>

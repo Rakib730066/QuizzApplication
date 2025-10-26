@@ -8,21 +8,18 @@ import nl.inholland.quizzapplication.utils.SceneManager;
 
 public class ResultsController {
 
-    @FXML
-    private Label lblFinalScore;
-
-    @FXML
-    private Button btnBackToMenu;
-
-    @FXML
-    private void initialize() {
-        btnBackToMenu.setOnAction(e -> {
-            Stage stage = (Stage) btnBackToMenu.getScene().getWindow();
-            SceneManager.loadMenuScene(stage);
-        });
-    }
+    @FXML private Label playerNameLabel;
+    @FXML private Label finalScoreLabel;
 
     public void setScore(int score) {
-        lblFinalScore.setText("Your score: " + score);
+        finalScoreLabel.setText("Your final score: " + score);
+        String name = GameManager.getInstance().getPlayerName();
+        playerNameLabel.setText("Well done, " + (name == null || name.isBlank() ? "Player" : name) + "!");
+    }
+
+    @FXML
+    private void onBackToMenu() {
+        Stage stage = (Stage) finalScoreLabel.getScene().getWindow();
+        SceneManager.loadMenuScene(stage);
     }
 }
