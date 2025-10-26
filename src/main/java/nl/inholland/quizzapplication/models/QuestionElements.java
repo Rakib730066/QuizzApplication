@@ -2,6 +2,7 @@ package nl.inholland.quizzapplication.models;
 
 import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
+import com.fasterxml.jackson.annotation.JsonProperty;
 
 @JsonTypeInfo(
         use = JsonTypeInfo.Id.NAME,
@@ -14,8 +15,23 @@ import com.fasterxml.jackson.annotation.JsonTypeInfo;
 })
 public abstract class QuestionElements {
     private String name;
-    private String title;
 
-    public String getQuestion() { return title; } // used in controller
-    public void setQuestion(String title) { this.title = title; }
+    @JsonProperty("title")  // ✅ tell Jackson to map JSON "title" → this field
+    private String question;
+
+    public String getQuestion() {
+        return question;
+    }
+
+    public void setQuestion(String question) {
+        this.question = question;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
 }
